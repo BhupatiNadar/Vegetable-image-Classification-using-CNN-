@@ -1,9 +1,9 @@
-🥦 Vegetable Image Classification using CNN
+# 🥦 Vegetable Image Classification using CNN
 
 A Deep Learning project that classifies vegetable images using a Convolutional Neural Network (CNN) built with PyTorch.
 The model learns visual features such as color, texture, and shape to accurately identify different vegetable categories.
 
-📌 Project Overview
+# 📌 Project Overview
 
 Image classification is a core task in Computer Vision. In this project, a CNN model is trained to automatically recognize vegetables from images.
 
@@ -11,7 +11,7 @@ The model extracts spatial features from images using convolutional layers and p
 
 This project demonstrates how deep learning models can be applied to real-world image classification problems.
 
-🧠 Model Architecture
+# 🧠 Model Architecture
 
 The CNN model consists of multiple layers:
 
@@ -35,7 +35,7 @@ Softmax Output Layer
 
 Produces probability scores for each vegetable class.
 
-📂 Dataset
+# 📂 Dataset
 
 The dataset contains images of different vegetables used for training and testing the model.
 
@@ -56,7 +56,7 @@ dataset
 │   ├── capsicum
 
 ```
-⚙️ Data Preprocessing
+# ⚙️ Data Preprocessing
 
 Images are preprocessed before training the model.
 
@@ -76,7 +76,7 @@ transform = transforms.Compose([
     transforms.Normalize((0.5,), (0.5,))
 ])
 ```
-🚀 Training Details
+# 🚀 Training Details
 
 The model is trained using the following configuration:
 
@@ -88,7 +88,7 @@ Epochs	5
 
 The model learns by minimizing the loss using backpropagation and gradient descent.
 
-📊 Model Performance
+# 📊 Model Performance
 
 After training, the CNN model achieves high accuracy in identifying vegetable classes.
 
@@ -114,7 +114,7 @@ Matplotlib
 
 Google Colab / Jupyter Notebook
 
-📦 Installation
+# 📦 Installation
 
 Clone the repository:
 
@@ -142,7 +142,7 @@ img = img.unsqueeze(0)
 model.eval()
 with torch.no_grad():
     output = model(img)
-📌 Applications
+# 📌 Applications
 
 Smart agriculture systems
 
@@ -152,7 +152,7 @@ Grocery store inventory management
 
 Computer vision learning projects
 
-🔮 Future Improvements
+# 🔮 Future Improvements
 
 Implement Transfer Learning (ResNet, EfficientNet)
 
@@ -162,11 +162,11 @@ Deploy the model using Streamlit or Flask
 
 Build a web app for real-time prediction
 
-🤝 Contributing
+# 🤝 Contributing
 
 Contributions are welcome!
 Feel free to fork this repository and submit a pull request.
 
-📜 License
+# 📜 License
 
 This project is open-source 
